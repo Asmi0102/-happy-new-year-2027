@@ -29,12 +29,12 @@ footer{text-align:center;padding:36px 16px;background:#08061c}footer a{margin:0 
 #mute{margin-left:auto}
 #mute{margin-left:auto}
 
-#mute{margin-left:auto;display:flex;align-items:center;gap:7px}
+#mute{position:absolute;right:12px;top:50%;translate:0 -50%;display:flex;align-items:center;gap:7px}
 .eq{display:flex;gap:2px;align-items:flex-end;height:14px}.eq i{width:3px;height:6px;background:var(--gold)}
 .spark,.heart{display:inline-block;width:14px;height:14px}.spark{background:var(--gold);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
 .heart{background:var(--pink);clip-path:polygon(50% 100%,0 45%,0 18%,20% 0,50% 18%,80% 0,100% 18%,100% 45%)}
-.year{display:flex;justify-content:center}.year i{font-style:normal;display:block}.year .slot{height:1em;overflow:hidden}.reel{transform:translateY(-1em)}
-.year .d{height:1em;background:linear-gradient(var(--gold),var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.year{display:flex;justify-content:center}.year i{font-style:normal;display:block}.year .slot{height:1em;overflow:hidden}.reel{display:block;transition:transform 2s cubic-bezier(.3,.1,.25,1)}
+.year .d{height:1em;font-variant-numeric:lining-nums;background:linear-gradient(var(--gold),var(--pink),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
 .gift,.door,.rocket{display:inline-block;position:relative}
 .gift{width:70px;height:56px;margin-top:20px;background:linear-gradient(90deg,var(--pink) 42%,var(--gold) 42% 58%,var(--pink) 58%)}
 .gift:before{content:"";position:absolute;left:-6px;right:-6px;top:-14px;height:15px;background:var(--gold);border-radius:4px;transition:.4s}.open .gift:before{transform:translateY(-16px) rotate(-14deg)}

@@ -30,5 +30,12 @@ for(let i=1;i<=3;i++){const b=document.createElement('button');b.className='box'
 $('future').onclick=()=>{$('futureOut').textContent=pick(FUTURE);burst()};
 $('mute').onclick=()=>{setMusic(!music);if(!music)window.speechSynthesis?.cancel()};
 $('enter').onclick=()=>{setMusic(true);welcome();confetti();$('wishes').scrollIntoView()};
-function tick(){let s=Math.floor((new Date(2027,0,1)-Date.now())/1000);if(s<=0){$('count').textContent='2027 is here!';return}$('count').innerHTML=[['Days',s/86400],['Hours',s/3600%24],['Minutes',s/60%60],['Seconds',s%60]].map(([n,v])=>`<div><b>${Math.floor(v)}</b>${n}</div>`).join('')}
+// Big year: shows 2026 until the countdown ends, then 2027 (visitor's local time).
+const yearNow=()=>Date.now()>=new Date(2027,0,1)?'2027':'2026';
+let shownYear;
+function rollYear(y){shownYear=y;$('year').setAttribute('aria-label',y);[...$('year').querySelectorAll('.reel')].forEach((r,i)=>r.style.transform=`translateY(-${10+ +y[i]}em)`)}
+$('year').innerHTML='<i class="slot"><i class="reel">'.concat([...'01234567890123456789'].map(n=>`<i class="d">${n}</i>`).join(''),'</i></i>').repeat(4);
+[...$('year').querySelectorAll('.reel')].forEach((r,i)=>r.style.transitionDelay=i*.15+'s');
+setTimeout(()=>{rollYear(yearNow());setTimeout(()=>$('year').querySelectorAll('.reel').forEach(r=>r.style.transitionDelay='0s'),2600)},400);
+function tick(){if(shownYear&&shownYear!=yearNow()){rollYear(yearNow());confetti()}let s=Math.floor((new Date(2027,0,1)-Date.now())/1000);if(s<=0){$('count').textContent='2027 is here!';return}$('count').innerHTML=[['Days',s/86400],['Hours',s/3600%24],['Minutes',s/60%60],['Seconds',s%60]].map(([n,v])=>`<div><b>${Math.floor(v)}</b>${n}</div>`).join('')}
 tick();setInterval(tick,1000);
