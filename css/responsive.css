@@ -1,0 +1,1 @@
+@media(max-width:600px){.grid{grid-template-columns:1fr}nav{gap:10px;font-size:.85rem}.glass{margin:12px 8px;padding:18px}.tiles{grid-template-columns:repeat(4,60px)}.tiles button{height:60px}}

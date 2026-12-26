@@ -1,0 +1,4 @@
+h1 span{animation:shine 6s linear infinite}@keyframes shine{to{background-position:300%}}
+.box:hover{animation:wiggle .5s infinite}@keyframes wiggle{25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.pop{animation:pop .5s}@keyframes pop{from{transform:scale(.4);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

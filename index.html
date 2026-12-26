@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Year 2027 – A World of Happiness</title><link rel="icon" href="assets/icons/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head><body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav aria-label="Main"><a class="logo" href="#home">2027 ✨</a><a href="#home">Home</a><a href="#wishes">Wishes</a><a href="#games">Games</a><a href="#gifts">Gifts</a><a href="#about">About</a><button id="mute" aria-pressed="false">🔈 Play music</button></nav>
+<main>
+<section id="recipient" class="glass" hidden><h2 id="rTitle"></h2><p id="rFrom"></p><p id="rMsg" class="quote"></p><button id="rOpen" class="btn">Open Your Surprise</button> <button id="rShare" class="btn alt">Share This Greeting</button><p id="rSurprise" class="pop" aria-live="polite"></p></section>
+<section id="home" class="hero"><p>New Year 2027 – A World of Happiness</p><h1>Happy New Year<span>2027</span></h1><p>“A new year. A new chapter. A new opportunity to shine.”</p>
+<p><em>A New Beginning. A Thousand New Dreams.</em></p><div id="count" class="count" role="timer"></div><button id="enter" class="btn">Enter the Celebration</button></section>
+<section class="creator"><img class="avatar" src="assets/images/asmita-profile.jpg" alt="Asmita Yadav"><h3>Asmita Yadav</h3><p>Designed &amp; Developed with Love by Asmita Yadav | Software Engineering Student.</p></section>
+<section id="wishes"><h2>Make a greeting</h2><div class="glass"><div class="grid">
+<label>1. Your name<input id="from" maxlength="30" autocomplete="name"></label><label>2. Receiver’s name<input id="to" maxlength="30"></label>
+<label>3. Relationship<select id="rel"></select></label><label>4. Wish category<select id="cat"></select></label></div>
+<label>5. Pick a wish<select id="msg"></select></label><p id="preview" class="quote"></p>
+<p>6. Pick a card design</p><div id="themes" class="chips"></div>
+<p>7. Preview and share</p><canvas id="card" width="1080" height="1350" role="img" aria-label="Greeting card preview"></canvas>
+<div class="row"><button class="btn" data-act="copy">Copy Wish</button><button class="btn" data-act="download">Download Greeting Card</button><button class="btn" data-act="whatsapp">Share on WhatsApp</button><button class="btn" data-act="share">Share via Other Apps</button><button class="btn" data-act="link">Copy Greeting Link</button><button class="btn alt" data-act="again">Generate Another Wish</button></div></div></section>
+<section id="games"><h2>Games</h2><div id="tabs" class="chips"></div><div id="stage" class="glass"></div></section>
+<section id="gifts"><h2>Mystery gift boxes</h2><div id="boxes" class="row"></div><p id="giftOut" class="quote" aria-live="polite"></p>
+<div class="glass"><h2>Your 2027 message</h2><button id="future" class="btn">Discover Your 2027 Message</button><p id="futureOut" class="quote" aria-live="polite"></p><small>Just for fun, not a real prediction.</small></div></section>
+<section id="about" class="glass creator"><h2>About the Creator</h2><img class="avatar" src="assets/images/asmita-profile.jpg" alt="Asmita Yadav"><h3>Asmita Yadav</h3><p><b>Software Engineering Student &amp; Creator</b></p>
+<p>Hello! I'm Asmita Yadav, a software engineering student passionate about technology, creativity and building interactive digital experiences. I created this New Year celebration platform to spread happiness, positivity and beautiful memories with everyone.</p><p>Concept, Design &amp; Development by Asmita Yadav.</p></section>
+</main>
+<footer><h3>NEW YEAR 2027 – A WORLD OF HAPPINESS</h3><p>Spread Happiness. Share Smiles. Create Memories.</p><p><a href="#home">Home</a> <a href="#wishes">Wishes</a> <a href="#games">Games</a> <a href="#gifts">Gifts</a> <a href="#about">About</a></p><p>Created with ❤️ by Asmita Yadav.</p></footer>
+<div id="toast" role="status"></div>
+<script src="js/fireworks.js"></script><script src="js/audio.js"></script><script src="js/wishes.js"></script><script src="js/greeting.js"></script><script src="js/sharing.js"></script><script src="js/games.js"></script><script src="js/main.js"></script>
+</body></html>
